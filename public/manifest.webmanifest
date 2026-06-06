@@ -1,0 +1,23 @@
+{
+  "name": "ルート街路ビュー再生",
+  "short_name": "RouteGV",
+  "description": "出発地から目的地までを街路画像で連続再生する。Mapillary主体・非カバー区間はGoogle Embedで補完。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0e12",
+  "theme_color": "#0e141a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

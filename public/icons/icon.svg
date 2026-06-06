@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ルート街路ビュー再生">
+  <rect width="512" height="512" rx="112" fill="#0e141a"/>
+  <path d="M150 388 C 215 356 238 300 272 270 C 312 238 300 176 366 152"
+        fill="none" stroke="#3ddc97" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="366" cy="152" r="34" fill="#3ddc97"/>
+  <circle cx="366" cy="152" r="18" fill="#0e141a"/>
+  <circle cx="366" cy="152" r="8" fill="#3ddc97"/>
+  <circle cx="150" cy="388" r="58" fill="#3ddc97"/>
+  <path d="M134 360 L134 416 L184 388 Z" fill="#0e141a"/>
+</svg>
